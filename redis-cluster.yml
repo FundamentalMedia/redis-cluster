@@ -70,7 +70,7 @@ spec:
         fsGroupChangePolicy: OnRootMismatch
       containers:
         - name: redis
-          image: redis:6.2.24-alpine3.22
+          image: redis:6.2.24-bookworm
           ports:
             - containerPort: 6379
               name: client
